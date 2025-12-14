@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars Kaşifi: Kurtuluş Görevi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔴 Mars Kaşifi: Kurtuluş Görevi</h1>
+        
+        <p id="tur-gosterge">Tur: 1 / Kalan: 14</p>
+        
+        <div id="kaynak-durumu" class="durum-kutusu">
+            <h2>Mevcut Kaynaklar</h2>
+            <p id="enerji-gosterge">Enerji: 100</p>
+            <p id="malzeme-gosterge">Malzeme: 0 / Gereken: 75</p>
+            <p id="oksijen-gosterge">Oksijen: 100</p>
+            <p id="risk-gosterge">Risk Seviyesi: 0%</p>
+        </div>
+        
+        <div id="eylem-alani">
+            <h2>Tur Eyleminiz (Enerji Harcama)</h2>
+            <button onclick="eylemSec(1)">1. Kapsamlı Keşif (-25 Enerji)</button>
+            <button onclick="eylemSec(2)">2. Temel Toplama (-10 Enerji)</button>
+            <button onclick="eylemSec(3)">3. Oksijen Üretimi (-5 Enerji)</button>
+        </div>
+
+        <div id="sonuc-mesaji" class="feedback-message">Görev: 15. Tura kadar 75 Malzeme toplayın ve hayatta kalın!</div>
+
+        <button class="reset-button" onclick="oyunuSifirla()">Görevi Sıfırla</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+              </html>
+              
